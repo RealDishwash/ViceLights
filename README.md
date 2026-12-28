@@ -3,8 +3,8 @@
 A small GTA VI mod that makes Windows Dynamic Lighting devices follow the game: monitors, keyboards, mice and anything
 else Windows 11 lists under **Settings > Personalisation > Dynamic Lighting**.
 
-> **Early version.** The game side runs against a stand-in for ViceHook. It has not been tried on real lights or in the
-> real game yet.
+> **Early version.** It works in the game on Windows 11 with one Dynamic Lighting monitor. Other devices have not been
+> tried yet.
 
 | In the game | The lights |
 |---|---|
@@ -25,7 +25,8 @@ You need Windows 11, GTA VI 1.0.2.1 (the Xbox Series build) in a runner that loa
 [ViceHook](https://github.com/0x000NULL/vicehook) or [VISE](https://github.com/letilav0/VISE) with its ViceHook layer.
 Story mode only.
 
-1. Put `ViceLights.asi` and `ViceLights.ini` in the folder with your other `.asi` plugins (`plugins` for VISE).
+1. Download the zip from [Releases](https://github.com/RealDishwash/ViceLights/releases/latest) and put `ViceLights.asi`
+   and `ViceLights.ini` in the folder with your other `.asi` plugins (`plugins` for VISE).
 2. In Windows, turn on **Use Dynamic Lighting on my devices** and **Compatible apps in the foreground always control
    lighting**.
 3. If the maker's own lighting app is running, let it leave the lights to Windows.
